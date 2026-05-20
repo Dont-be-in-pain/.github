@@ -1,4 +1,4 @@
-## 환자 보호자간 연계 서비스 앱 개발 🏥
+## AI기반 환자-보호자-병원간 건강기록 연계 서비스 앱 개발 🏥
 
 <img width="947" height="530" alt="스크린샷 2026-05-20 오후 11 22 52" src="https://github.com/user-attachments/assets/54c94b41-1c7a-4c51-a846-7386c91c1184" />
 <img width="947" height="530" alt="스크린샷 2026-05-20 오후 11 23 03" src="https://github.com/user-attachments/assets/d36866a2-0404-465f-a9c6-07b9a89c35b4" />
