@@ -25,11 +25,11 @@
 <img width="947" height="530" alt="스크린샷 2026-05-20 오후 11 27 59" src="https://github.com/user-attachments/assets/db8e0a51-59ff-4d69-a4c4-da6e17d93e40" />
 
 
-##API명세서 작성
+## API명세서 작성
 <img width="1280" height="433" alt="image" src="https://github.com/user-attachments/assets/a638aee1-93d6-4200-b1df-93229c98634f" />
 
-##변수명 설정
+## 변수명 설정
 <img width="1280" height="888" alt="image" src="https://github.com/user-attachments/assets/50b12d69-6b7b-4762-964a-4e256257cf41" />
 
-###유스케이스 예시...
+## 유스케이스 예시...
 <img width="691" height="744" alt="스크린샷 2026-05-20 오후 11 29 56" src="https://github.com/user-attachments/assets/584d0a55-a643-48ee-b3c2-2c8662399521" />
